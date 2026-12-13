@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "repos": {
     "Dark-Moon": {
-      "stars": 1513,
-      "forks": 296,
+      "stars": 1524,
+      "forks": 305,
       "watchers": 16,
       "description": "Open-source autonomous AI penetration testing. 50 specialist agents across web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM (OWASP LLM Top 10), with an evidence-checked attack-path graph. Runs on a local LLM behind a Privacy Gateway. Integrates with GitHub, GitLab, Jenkins, VS Code, JetBrains, n8n, Grafana & Splunk.",
       "language": "Python",
@@ -13,7 +13,7 @@
       "contributors": 13,
       "commits": 333,
       "pushed_at": "2026-12-08",
-      "open_issues": 6
+      "open_issues": 7
     },
     "darkmoon-scan-action": {
       "stars": 1,
@@ -73,7 +73,7 @@
     }
   },
   "org": {
-    "followers": 45,
+    "followers": 46,
     "public_repos": 46
   }
 }
