@@ -95,7 +95,7 @@ Point Darkmoon at a target you are authorized to test. **50 specialist AI agents
 
 | Repository | What it is |
 |---|---|
-| [**Dark-Moon**](https://github.com/ASCIT31/Dark-Moon) | The platform. 50 agents, 50+ offensive tools orchestrated over MCP, Privacy Gateway, CI/CD native. `git clone` and run your first assessment in minutes. |
+| [**Dark-Moon**](https://github.com/ASCIT31/Dark-Moon) | The platform. 50 agents, 140+ offensive tools orchestrated over MCP, Privacy Gateway, CI/CD native. `git clone` and run your first assessment in minutes. |
 | [**darkmoon-scan-action**](https://github.com/ASCIT31/darkmoon-scan-action) | GitHub Action that runs the open-source engine in your pipeline. No license needed. Findings land as artifacts. |
 | [**Darkmoon-Benchmarks**](https://github.com/ASCIT31/Darkmoon-Benchmarks) | Benchmark records run by the Darkmoon team, with data and limits: a 21-run, 16-configuration LLM pentest study on OWASP Juice Shop (1 Darkmoon run), and 11 recorded Juice Shop runs (5 to 57 findings; the largest: 57 raw findings, 24 exploited, 33 confirmed, Claude Opus 4.6 cloud), not independently reproduced. |
 | [**darkmoon-research**](https://github.com/ASCIT31/darkmoon-research) | Evidence corpus: runs across cloud, identity, CI/CD, IaC, data and IoT firmware, validated on public labs. |

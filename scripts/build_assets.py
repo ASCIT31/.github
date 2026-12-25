@@ -134,7 +134,7 @@ def darkmoon_banner():
     lw = 560; lh = lw * 536 / 3184; x0 = Wd - lw - 70
     logo = f'<image href="{b64(A / "logos/darkmoon-logotype-alice.png")}" x="{x0}" y="52" width="{lw}" height="{lh:.1f}"/>'
     t1 = T(MONO, 'REVEAL WHAT’S HIDDEN', 22, x0, 190, ALICE, ls=2)
-    sub = 'Open-source autonomous AI pentesting  ·  50 agents  ·  50+ tools  ·  Privacy Gateway'
+    sub = 'Open-source autonomous AI pentesting  ·  50 agents  ·  140+ tools  ·  Privacy Gateway'
     size = 17
     while text_width(POPPINS, sub, size) > lw: size -= 0.5
     t2 = T(POPPINS, sub, size, x0, 228, ALICE, opacity=0.9)
