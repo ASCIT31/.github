@@ -97,14 +97,14 @@ Point Darkmoon at a target you are authorized to test. **50 specialist AI agents
 |---|---|
 | [**Dark-Moon**](https://github.com/ASCIT31/Dark-Moon) | The platform. 50 agents, 50+ offensive tools orchestrated over MCP, Privacy Gateway, CI/CD native. `git clone` and run your first assessment in minutes. |
 | [**darkmoon-scan-action**](https://github.com/ASCIT31/darkmoon-scan-action) | GitHub Action that runs the open-source engine in your pipeline. No license needed. Findings land as artifacts. |
-| [**Darkmoon-Benchmarks**](https://github.com/ASCIT31/Darkmoon-Benchmarks) | Open, reproducible benchmark of autonomous AI pentesters on public vulnerable labs. 57 real vulnerabilities on OWASP Juice Shop in 28.5 minutes, on a local LLM. |
+| [**Darkmoon-Benchmarks**](https://github.com/ASCIT31/Darkmoon-Benchmarks) | Benchmark records run by the Darkmoon team, with data and limits: a 21-run, 16-configuration LLM pentest study on OWASP Juice Shop (1 Darkmoon run), and 11 recorded Juice Shop runs (5 to 57 findings; the largest: 57 raw findings, 24 exploited, 33 confirmed, Claude Opus 4.6 cloud), not independently reproduced. |
 | [**darkmoon-research**](https://github.com/ASCIT31/darkmoon-research) | Evidence corpus: runs across cloud, identity, CI/CD, IaC, data and IoT firmware, validated on public labs. |
 | [**Dark-Moon-CI-Demo**](https://github.com/ASCIT31/Dark-Moon-CI-Demo) | A demo pentest pipeline you can fork to see the Action in motion. |
 | [**Awesome-AI-Penetration-Testing**](https://github.com/Dark-Moon-X/Awesome-AI-Penetration-Testing) | Curated list of AI and LLM powered pentesting tools, platforms, benchmarks and research. |
 
 <div align="center">
 
-[⭐ Star Darkmoon](https://github.com/ASCIT31/Dark-Moon) · [▶️ 60-second demo](https://youtu.be/1bFRVuMkZzY) · [🧪 Live demo](https://demo.dark-moon.org) · [📖 Documentation](https://docs.dark-moon.org) · [📊 Benchmark](https://github.com/ASCIT31/Darkmoon-Benchmarks)
+[📊 Darkmoon — performance, comparisons and limits](https://dark-moon.org/benchmarks/#performance-comparisons-limits) · [📰 In the media and on video](https://dark-moon.org/press/) · [⭐ Star Darkmoon](https://github.com/ASCIT31/Dark-Moon) · [▶️ 2-minute demo](https://youtu.be/1bFRVuMkZzY) · [🧪 Live demo](https://demo.dark-moon.org) · [📖 Documentation](https://docs.dark-moon.org) · [📊 Benchmark](https://github.com/ASCIT31/Darkmoon-Benchmarks)
 
 </div>
 
@@ -117,7 +117,7 @@ Point Darkmoon at a target you are authorized to test. **50 specialist AI agents
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ASCIT31/.github/main/profile/assets/stats-dark.svg">
-  <img alt="Key numbers: GitHub stars, forks, contributors, commits, 50 AI agents, 57 real vulnerabilities on Juice Shop" src="https://raw.githubusercontent.com/ASCIT31/.github/main/profile/assets/stats-light.svg" width="100%">
+  <img alt="Key numbers: GitHub stars, forks, contributors, commits, 50 AI agents, 57 raw findings on Juice Shop from one Darkmoon team run" src="https://raw.githubusercontent.com/ASCIT31/.github/main/profile/assets/stats-light.svg" width="100%">
 </picture>
 
 <sub>Numbers refreshed daily from the GitHub API by <a href="https://github.com/ASCIT31/.github/blob/main/.github/workflows/refresh-profile.yml">a scheduled workflow</a>.</sub>

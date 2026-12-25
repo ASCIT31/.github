@@ -198,7 +198,7 @@ LANG_COLORS = {'Python': '#3572A5', 'TypeScript': '#3178c6', 'Shell': '#89e051',
 def stats_tiles(d, dark):
     dm = d['repos']['Dark-Moon']
     tiles = [(fmt(dm['stars']), 'GitHub stars', 'Dark-Moon'), (fmt(dm['forks']), 'Forks', 'Dark-Moon'), (str(dm['contributors']), 'Contributors', 'Dark-Moon'),
-             (fmt(dm['commits']), 'Commits', 'master branch'), ('50', 'AI agents', 'one per technology'), ('57', 'Real vulns', 'Juice Shop · 28.5 min')]
+             (fmt(dm['commits']), 'Commits', 'master branch'), ('50', 'AI agents', 'one per technology'), ('57', 'Raw findings', 'Juice Shop · 1 team run')]
     n = len(tiles); gap = 14; Wd = 1200; tw = (Wd - gap * (n - 1)) / n; H = 128
     bg = '#24242A' if dark else '#F4F6F5'; fg = WHITE if dark else CARBON; sub = '#9AA19E' if dark else '#5C615F'; line = GREEN
     out = []
