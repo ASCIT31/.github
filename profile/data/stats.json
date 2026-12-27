@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "repos": {
     "Dark-Moon": {
-      "stars": 1629,
-      "forks": 347,
+      "stars": 1637,
+      "forks": 349,
       "watchers": 16,
       "description": "Open-source autonomous AI penetration testing: 50 specialist agents for web, API, cloud, Active Directory, Kubernetes, CI/CD and AI/LLM, with an evidence-checked attack-path graph. Runs locally with a local or cloud LLM (a Privacy Gateway masks target identifiers). Integrates with GitHub, GitLab, Jenkins, VS Code, JetBrains, n8n, Grafana, Splunk.",
       "language": "Python",
@@ -30,7 +30,7 @@
       "open_issues": 1
     },
     "Darkmoon-Benchmarks": {
-      "stars": 1,
+      "stars": 2,
       "forks": 1,
       "watchers": 0,
       "description": "Benchmark records of Darkmoon, the open-source autonomous AI pentester, run by the Darkmoon team (not independent): a 21-run LLM pentest study on OWASP Juice Shop and lab runs across web, cloud, infrastructure and IoT, with data, exploited/confirmed status and limits.",
